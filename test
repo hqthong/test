@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Trang Web Đầu Tiên</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; margin-top: 50px; }
+        button { background-color: #007BFF; color: white; border: none; padding: 10px 20px; cursor: pointer; }
+        button:hover { background-color: #0056b3; }
+    </style>
+</head>
+<body>
+    <h1>Xin chào!</h1>
+    <p>Đây là trang web viết bằng HTML và CSS cơ bản.</p>
+    <button onclick="alert('Bạn vừa bấm nút!')">Bấm vào đây</button>
+</body>
+</html>
